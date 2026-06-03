@@ -82,11 +82,11 @@ RouterOS-скрипт, який автоматично завантажує IPv4
 | `ccLower` | `{"ru";"by"}` | Коди країн у нижньому регістрі (для URL) |
 | `ccUpper` | `{"RU";"BY"}` | Коди країн у верхньому регістрі (для коментаря в address list) |
 
-Щоб додати Україну — допишіть до обох масивів на однаковому індексі:
+Щоб додати Китай чи будь-яку іншу країну — допишіть до обох масивів на однаковому індексі:
 
 ```routeros
-:local ccLower {"ru";"by";"ua"}
-:local ccUpper {"RU";"BY";"UA"}
+:local ccLower {"ru";"by";"cn"}
+:local ccUpper {"RU";"BY";"CN"}
 ```
 
 Після редагування повторно виконайте `/import update-banned-ip.rsc` для застосування змін і оновлення планувальника.
@@ -140,3 +140,9 @@ https://www.ipdeny.com/ipblocks/data/countries/by.zone
 ```routeros
 /file remove [find name=update-banned-ip.rsc]
 ```
+
+---
+
+## Подяка
+
+Цей скрипт створено за допомогою [Claude Code](https://claude.ai/code). Дякуємо компанії Anthropic за чудовий інструмент!
